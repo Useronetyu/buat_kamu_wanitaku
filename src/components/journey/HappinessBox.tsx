@@ -37,7 +37,7 @@ const COMPLIMENTS = [
   "Kamera di tanganku mungkin biasa aja, tapi objeknya kamu ya bakal selalu luar biasa 📸",
   "Istirahat yang nyenyak ya cantikk, mimpi indah dan simpan senyummu buat besok pagi ✨",
   "Terima kasih ya sudah jadi tempat paling nyaman buat pulang 🏡",
-  "Terima kasih ya sayang udah nerima cintaku. Percayalah, sebelum bisa ngungkapin semuanya, aku butuh waktu buat ngumpulin keberanian ngomong langsung ke kamu ✨",
+  "Terima kasih ya sayang udah nerima cintaku. Percayalah, sebelum bisa ngungkapin semuanya, aku butuh waktu buat ngumpulin keberanian ngomong langsung ke kamu ✨"
 ];
 
 function Celebration({ id }: { id: number }) {
