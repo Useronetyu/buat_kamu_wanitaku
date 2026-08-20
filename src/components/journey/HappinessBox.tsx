@@ -29,12 +29,15 @@ const CARDS = [
 ];
 
 const COMPLIMENTS = [
-  "Pelukan virtual paling erat buat kamu 🤗 Kamu itu tempat teraman yang pernah aku punya.",
   "Senyum kamu tuh jenis cahaya yang bikin hari terberat aku jadi masuk akal ✨",
-  "Kalau semesta minta satu alasan aku semangat berjuang, aku sebut nama kamu 💖",
-  "Kamu cantik bukan cuma pas rapi — pas berantakan dan lelah pun kamu tetap favoritku 🌹",
-  "Terima kasih sudah bertahan bareng aku. Kamu hebat, dan aku sayang kamu 🤍",
   "Dipeluk jauh, tapi rasanya dekat. Nih, satu pelukan lagi biar cukup sampai besok 🫂",
+  "Kamu cantik bukan cuma pas rapi – pas berantakan dan lelah pun kamu tetap favoritku 🌹",
+  "ngobrol bentar sama kamu langsung bikin bateraiku penuh lagi 🔋",
+  "Gak perlu hal mewah, tahu kamu ada dan baik-baik aja udah bikin hariku tenang 🤍",
+  "Kamera di tanganku mungkin biasa aja, tapi objeknya kamu ya bakal selalu luar biasa 📸",
+  "Istirahat yang nyenyak ya cantikk, mimpi indah dan simpan senyummu buat besok pagi ✨",
+  "Terima kasih ya sudah jadi tempat paling nyaman buat pulang 🏡",
+  "Terima kasih ya sayang udah nerima cintaku. Percayalah, sebelum bisa ngungkapin semuanya, aku butuh waktu buat ngumpulin keberanian ngomong langsung ke kamu ✨",
 ];
 
 function Celebration({ id }: { id: number }) {
